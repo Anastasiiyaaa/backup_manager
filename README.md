@@ -45,17 +45,14 @@
 ├── main.py                  # Точка входа в приложение
 ├── minus.svg                # Иконка интерфейса
 ├── plus.svg                 # Иконка интерфейса
-└── README.md
-'''
+└── README.md ```
 
 ## Запуск проекта
 
 1. Убедитесь, что установлен Python 3.10+.
 2. Установите зависимости:
    ```bash
-   pip install -r requirements.txt
-   '''
+   pip install -r requirements.txt ```
 3. Запустите приложение из корня проекта:
  ```bash
-  python main.py
-  '''
+  python main.py ```
